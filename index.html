@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="icon" href="./images/paper.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="main-container">
+
+        <div class="main-container-header">
+            <div class="game-title-container">
+                <h1 class="game-title">Rock Paper Scissors</h1>
+                <p>by Savinah Florensha Braga</p>
+            </div>
+
+            <div class="scoreboard-container">
+                <p id="winsScore" style="color: green;">Wins <span style="font-weight: 600;">0</span></p>
+                <p id="lossesScore" style="color: red;">Losses <span style="font-weight: 600;">0</span></p>
+                <p id="drawsScore" style="color: rgb(24, 24, 24);">Draws <span style="font-weight: 600;">0</span></p>
+
+                <button class="reset-button" onclick="resetScore()">Reset score</button>
+                
+            </div>
+
+        </div>
+
+        <div class="main-container-grid-row-2">
+
+            <div class="display-picks-container">
+                <div class="playerComputer-pick-container">
+                    <div class="player-identifier">
+                        <p style="font-weight: 600;">You</p>
+                    </div>
+                    <div class="playerPick-image-display" id="playerPickDisplay">
+                        <img class="image-pick" src="./images/player.png">
+                    </div>
+                </div>
+                <div class="divider"></div>
+                <div class="playerComputer-pick-container">
+                    <div class="player-identifier">
+                        <p style="font-weight: 600;">Computer</p>
+                    </div>
+                    <div class="computerPick-image-display" id="computerPickDisplay">
+                        <img class="image-pick" src="./images/robot.png">
+                    </div>
+                </div>
+            </div>
+
+            <div class="conclusion-message-container" id="conclusionMessageContainer">
+                <div class="conclusion-message gray">
+                    <p>Pick a move to start 🙂</p>
+                </div>
+            </div>
+
+            <div class="player-pick-buttons-container">
+                <button class="player-pick-buttons rock-button" onclick="playGame('rock')">
+                    <img src="./images/rock.png" alt="">
+                </button>
+                <button class="player-pick-buttons paper-button" onclick="playGame('paper')">
+                    <img src="./images/paper.png" alt="">
+                </button>
+                <button class="player-pick-buttons scissors-button" onclick="playGame('scissors')">
+                    <img src="./images/scissors.png" alt="">
+                </button>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script src="./script.js"></script>
+</body>
+
+</html>

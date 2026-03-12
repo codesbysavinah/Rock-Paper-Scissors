@@ -1,0 +1,247 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Poppins, Arial, Helvetica, sans-serif;
+}
+
+body {
+
+    background-color: #fad6c1;
+    height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: default;
+}
+
+.main-container {
+    background-color: #fdf7d9;
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 25px;
+
+    width: 45%;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+}
+
+.main-container-header {
+    height: min-content;
+    width: 100%;
+
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.game-title-container {
+    flex-grow: 1;
+}
+
+.scoreboard-container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.reset-button {
+    background-color: rgba(243, 255, 75, 0.295);
+    border: 2px solid rgb(201, 201, 3);
+    border-radius: 10px;
+    padding: 5px 10px;
+    font-weight: 500;
+
+    white-space: nowrap;
+}
+
+.reset-button:hover {
+    background-color: rgb(243, 255, 75);
+    cursor: pointer;
+}
+
+.main-container-grid-row-2 {
+    height: 100%;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+
+    row-gap: 20px;
+}
+
+.display-picks-container {
+
+    display: grid;
+    grid-template-columns: 1fr 1px 1fr;
+
+    height: 50%;
+}
+
+.divider {
+    border-left: 2px solid black;
+}
+
+.playerComputer-pick-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+
+    row-gap: 8px;
+}
+
+.playerPick-image-display,
+.computerPick-image-display {
+    border: 1px solid rgb(73, 73, 73);
+
+    width: 60%;
+    min-width: 160px;
+    aspect-ratio: 1/1;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-pick {
+    height: 60%;
+    aspect-ratio: 1/1;
+
+    max-height: 1px;
+    min-height: 60%;
+}
+
+.conclusion-message-container {
+    height: min-content;
+    width: 100%;
+}
+
+.conclusion-message {
+    height: 50px;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.conclusion-message p {
+    font-weight: bold;
+}
+
+.gray {
+    background-color: rgba(128, 128, 128, 0.171);
+    border: 2px solid gray;
+    border-radius: 10px;
+}
+
+.green {
+    background-color: rgba(106, 255, 118, 0.315);
+    border: 2px solid rgb(76, 212, 42);
+    border-radius: 10px;
+}
+
+.red {
+    background-color: rgba(255, 75, 75, 0.308);
+    border: 2px solid rgb(255, 65, 65);
+    border-radius: 10px;
+}
+
+.yellow {
+    background-color: rgba(243, 255, 75, 0.295);
+    border: 2px solid rgb(215, 226, 57);
+    border-radius: 10px;
+}
+
+.player-pick-buttons-container {
+
+    flex-grow: 1;
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 8%;
+}
+
+.player-pick-buttons {
+    height: 100%;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    border: none;
+}
+
+.player-pick-buttons img {
+    max-height: 1px;
+    min-height: 70%;
+}
+
+.rock-button {
+    background-color: #70809071;
+    border: 3px solid #708090;
+}
+
+.rock-button:hover {
+    background-color: #708090;
+    cursor: pointer;
+}
+
+.paper-button {
+    background-color: #ed9bf894;
+    border: 3px solid #ed9bf8;
+}
+
+.paper-button:hover {
+    background-color: #ed9bf8;
+    cursor: pointer;
+}
+
+.scissors-button {
+    background-color: #4683b47a;
+    border: 3px solid #4682B4;
+}
+
+.scissors-button:hover {
+    background-color: #4682B4;
+    cursor: pointer;
+}
+
+@media (max-width: 1300px) {
+    .main-container {
+        width: 45%;
+    }
+}
+@media (max-width: 1100px) {
+    .main-container {
+        width: 60%;
+    }
+
+}
+
+@media (max-width: 800px) {
+    .main-container {
+        width: 75%;
+    }
+
+}
+
+@media (max-width: 650px) {
+    .main-container {
+        width: 95%;
+    }
+
+    .game-title {
+        font-size: 30px;
+    }
+
+    .player-pick-buttons {
+        height: 80%;
+    }
+}
